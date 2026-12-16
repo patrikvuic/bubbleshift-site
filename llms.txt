@@ -1,6 +1,6 @@
 # Bubbleshift
 
-> Bubbleshift is a file converter for Mac (macOS 13+, Apple silicon), sold once for €4.99 on the Mac App Store. Start dragging a file in Finder, tap Shift and drop it on a format; tap Command for actions; tap Option for file commands. The new file appears beside the original. Everything runs on the Mac: no uploads, no account, no tracking, works offline.
+> Bubbleshift is a file converter for Mac (macOS 13+, Apple silicon), sold once for $4.99 (€5.99 in the eurozone) on the Mac App Store. Start dragging a file in Finder, tap Shift and drop it on a format; tap Command for actions; tap Option for file commands. The new file appears beside the original. Everything runs on the Mac: no uploads, no account, no tracking, works offline.
 
 ## What it does
 
@@ -34,7 +34,7 @@
 
 **Which formats can it convert?** Photos (HEIC, JPG, PNG, AVIF, WebP, RAW and more), PDFs, Word, Pages, Markdown, Excel, CSV, Numbers, Keynote and PowerPoint, videos (MOV, MP4, GIF), audio (M4A, WAV, FLAC, AIFF, MP3 input), subtitles and archives (ZIP, RAR, 7Z, TAR).
 
-**How much does it cost?** €4.99 once on the Mac App Store. No subscription and no in-app purchases.
+**How much does it cost?** $4.99 (€5.99 in the eurozone) once on the Mac App Store. No subscription and no in-app purchases.
 
 **Which Macs does it run on?** Macs with Apple silicon running macOS 13 Ventura or later. Background removal needs macOS 14.
 
