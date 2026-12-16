@@ -37,12 +37,15 @@
 <h2>Your controls</h2>
 <p>In the App Store edition, use Settings → Forget saved folder permissions to remove stored folder bookmarks. Revoke Automation permission in System Settings → Privacy &amp; Security → Automation. Delete files you no longer want using Finder. Quit Bubbleshift to clear the in-memory queue. There is no developer-held conversion account or file history to delete.</p>
 <h2>Purchases and support</h2>
-<p>Apple handles App Store purchases and may provide the developer with sales reports. Bubbleshift does not receive your payment-card details. If you choose to contact support, the information you send is used to investigate and reply to your request. Messages sent with the form on bubbleshift.io (what you type, and your email address if you give one) pass through Cloudflare, which hosts the website, and arrive as an email to the developer; the website does not store them. Avoid sending private documents unless needed and you choose to share them. Support correspondence is separate from the app&#x27;s local conversion processing.</p>
+<p>Apple handles App Store purchases and may provide the developer with sales reports. Bubbleshift does not receive your payment-card details. If you choose to contact support, the information you send is used to investigate and reply to your request. Messages sent with the form on bubbleshift.io (what you type, and your email address if you give one) pass through Cloudflare, which hosts the website, and arrive as an email to the developer; the website does not store them. The website counts how often its App Store buttons are clicked, as one total per day and page; no IP address, cookie or other information about the visitor is stored with it. Avoid sending private documents unless needed and you choose to share them. Support correspondence is separate from the app&#x27;s local conversion processing.</p>
 <h2>Changes</h2>
 <p>This policy may be updated when the app&#x27;s features or data practices change. The latest published policy is available through the app&#x27;s App Store listing.</p>
 <h2>Contact</h2><p>Bubbleshift is published by Patrik Vuić. Questions about this policy: <!--email_off--><a href="mailto:contact@bubbleshift.io">contact@bubbleshift.io</a><!--/email_off-->.</p></main>
 <footer><span>© 2026 Patrik Vuić</span><nav><a href="../guides/">Guides</a><a href="../support/">Support</a><a href="../support/#feedback">Report a bug</a><a href="../privacy/">Privacy policy</a></nav></footer>
 <script>(() => { const ct = (new URLSearchParams(location.search).get('ct') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40);
-if (ct) for (const a of document.querySelectorAll('a.store')) { const u = new URL(a.href); u.searchParams.set('ct', ct); a.href = u; } })()</script>
+for (const a of document.querySelectorAll('a.store')) {
+  if (ct) { const u = new URL(a.href); u.searchParams.set('ct', ct); a.href = u; }
+  a.addEventListener('click', () => { try { navigator.sendBeacon('/api/click', new URL(a.href).searchParams.get('ct') || 'site'); } catch {} });
+} })()</script>
 </body>
 </html>

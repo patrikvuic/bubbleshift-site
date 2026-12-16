@@ -124,6 +124,9 @@
 </script>
 <footer><span>© 2026 Patrik Vuić</span><nav><a href="../guides/">Guides</a><a href="../support/">Support</a><a href="../support/#feedback">Report a bug</a><a href="../privacy/">Privacy policy</a></nav></footer>
 <script>(() => { const ct = (new URLSearchParams(location.search).get('ct') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40);
-if (ct) for (const a of document.querySelectorAll('a.store')) { const u = new URL(a.href); u.searchParams.set('ct', ct); a.href = u; } })()</script>
+for (const a of document.querySelectorAll('a.store')) {
+  if (ct) { const u = new URL(a.href); u.searchParams.set('ct', ct); a.href = u; }
+  a.addEventListener('click', () => { try { navigator.sendBeacon('/api/click', new URL(a.href).searchParams.get('ct') || 'site'); } catch {} });
+} })()</script>
 </body>
 </html>
